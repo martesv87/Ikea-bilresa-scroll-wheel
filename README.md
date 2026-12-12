@@ -1,5 +1,7 @@
 # IKEA BILRESA Scroll Wheel – 3 Channels
 
+[![Add to Home Assistant](https://my.home-assistant.io/badges/blueprint_import.svg)](https://my.home-assistant.io/redirect/blueprint_import/?blueprint_url=https%3A%2F%2Fgithub.com%2Fmartesv87%2FIkea-bilresa-scroll-wheel%2Fblob%2Fmain%2Fikea_bilresa_scroll.yaml)
+
 A Home Assistant automation blueprint for the IKEA BILRESA scroll-wheel remote connected via Matter. One automation controls all three channels and nine event entities.
 
 ## Features
